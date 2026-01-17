@@ -8,6 +8,9 @@ import java.util.*;
 import java.util.stream.Stream;
 
 public class Djikstra {
+    /*
+    relaxing a node n = if(distance(n) > distance(prevN) + cost(prevN,n)) distance(n) = distance(prevN) + cost(prevN,n)
+     */
     public static void main(String[] args) {
         WeightedNode nodeA = new WeightedNode("A");
         WeightedNode nodeB = new WeightedNode("B");
